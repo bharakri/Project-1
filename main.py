@@ -1,0 +1,6 @@
+friend1 = input("Input the first friend's birthday: ")
+friend2 = input("Input the second friend's birthday: ")
+friend3 = input("Input the third friend's birthday: ")
+friend4 = input("Input the fourth friend's birthday: ")
+friend5 = input("Input the fifth friend's birthday: ")
+print(friend1, friend2, friend3, friend4, friend5)
